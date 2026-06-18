@@ -1,0 +1,1 @@
+public class Main {\n    public static void main(String[] args) {\n        System.out.println("Starting Java-Ledger-System service...");\n    }\n}\n

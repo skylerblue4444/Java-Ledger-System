@@ -1,0 +1,1 @@
+# Java-Ledger-System\n\n## Overview\nEnterprise-grade ledger system implementation in Java.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Java-Ledger-System.git\ncd Java-Ledger-System\n# Build instructions depend on the language\n```\n
